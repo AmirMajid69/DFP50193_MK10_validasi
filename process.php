@@ -1,4 +1,5 @@
 <?php
+session_start();
 // process.php
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
     // Menetapkan input kepada pemboleh ubah spesifik [cite: 13]
